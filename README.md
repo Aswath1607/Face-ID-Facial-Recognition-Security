@@ -1,10 +1,10 @@
 # Face ID: Facial Recognition Security System
-
+https://colab.research.google.com/drive/1C-AKKfohBaWIE_yaHbiKp7B8R1xblsWk?usp=sharing
 ## 1. Project Overview
 This project implements an end-to-end **Facial Recognition Security System** capable of detecting human faces in unconstrained environments, extracting high-dimensional facial feature embeddings, and classifying identities with probability confidence scores.
 
 The repository includes:
-- **`Facial_Recognition.ipynb`**: Complete Google Colab notebook replicating the module workflow, including automatic LFW dataset download, Google Drive integration, model serialization, and visual inference demos.
+- **`Facial_Recognition_System_Facial_Recognition_GUVI.ipynb`**: Complete Google Colab notebook replicating the module workflow, including automatic LFW dataset download, Google Drive integration, model serialization, and visual inference demos.
 - **`facial_recognition.py`**: Standalone modular Python script for running training and evaluation in local or server environments.
 - **`requirements.txt`**: Python dependencies required to execute the pipeline.
 
@@ -35,7 +35,7 @@ The system uses a three-stage deep learning and classical machine learning hybri
 ## 4. Steps to Run the Project
 
 ### Option A: Google Colab (Recommended)
-1. Upload `Facial_Recognition.ipynb` to [Google Colab](https://colab.research.google.com/).
+1. Upload `Facial_Recognition_System_Facial_Recognition_GUVI.ipynb` to [Google Colab](https://colab.research.google.com/).
 2. Run **Cell 1** to mount Google Drive and install required packages (`tensorflow`, `mtcnn`, `scikit-learn`, `tensorflow_hub`).
 3. Run **Cell 2 & Cell 3** to import libraries and automatically download/extract the LFW dataset into `/content/lfw`.
 4. Run **Cells 4–6** to extract face embeddings, train the SVM classifier, visualize the confusion matrix and training distribution, and save `face_recognition_model.pkl` to Google Drive.
